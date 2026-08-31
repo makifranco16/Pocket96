@@ -1,0 +1,1 @@
+import { View,StyleSheet } from 'react-native'; import { PixelText } from './PixelText'; export function EmptyState({message}:{message:string}){return <View style={s.box}><PixelText style={s.text}>{message}</PixelText></View>} const s=StyleSheet.create({box:{flex:1,alignItems:'center',justifyContent:'center',padding:20},text:{textAlign:'center',opacity:.7}});

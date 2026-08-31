@@ -1,0 +1,3 @@
+import { ReactNode } from 'react'; import { StyleSheet, View, ViewStyle } from 'react-native'; import { colors } from '@/constants/theme';
+export function LcdScreen({children,style,contrast='normal'}:{children:ReactNode;style?:ViewStyle;contrast?:'low'|'normal'|'high'}) {return <View style={[styles.screen,contrast==='low'&&styles.low,contrast==='high'&&styles.high,style]}><View pointerEvents="none" style={styles.lines}/>{children}</View>}
+const styles=StyleSheet.create({screen:{backgroundColor:colors.lcd,borderColor:colors.shadow,borderWidth:4,padding:14,overflow:'hidden'},lines:{...StyleSheet.absoluteFillObject,opacity:.07,borderTopWidth:1,borderBottomWidth:1,borderColor:colors.lcdText},low:{opacity:.88},high:{borderColor:'#000'}});
